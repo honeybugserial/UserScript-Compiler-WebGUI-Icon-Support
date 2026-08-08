@@ -15,3 +15,5 @@ https://github.com/HRussellZFAC023/UserScript-Compiler
 Compiled manifests include `icons` / `action.default_icon`, and the popup icon auto-resolves from the uploaded file.
 
 Verified that a compile with an icon and `includeNewTab: false` produces a valid package — icon referenced and written, no dangling newtab override, zero validation errors.
+
+![Screenshot of icon support in the Web GUI](https://raw.githubusercontent.com/honeybugserial/UserScript-Compiler-WebGUI-Icon-Support/refs/heads/main/screenshot.png)
