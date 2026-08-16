@@ -7,7 +7,7 @@ https://github.com/HRussellZFAC023/UserScript-Compiler
 
 ## TL;DR / Standalone Version
 
-Clone or download standalone 7z archive, extract, then **right‑click `run-UserScript-Compiler.bat` → Run as administrator**. It installs Node.js if you don't have it, sets up all dependencies, and launches the compiler in your default browser at **http://localhost:5173/**. No manual setup needed. You lazy person.
+Clone or download standalone 7z archive, extract, then **right‑click `run-UserScript-Compiler.bat` → Run as administrator**. It installs Node.js if you don't have it, sets up all dependencies, and launches the compiler in your default browser at **http://localhost:5173/**. No manual setup needed. For you lazy persons.
 
 
 ### Changes
