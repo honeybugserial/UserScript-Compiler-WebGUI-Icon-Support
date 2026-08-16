@@ -5,6 +5,11 @@ Lets you set the extension icon directly from the web GUI instead of only via th
 ** Original Repo***
 https://github.com/HRussellZFAC023/UserScript-Compiler
 
+## TL;DR / Standalone Version
+
+Clone or download standalone 7z archive, extract, then **right‑click `run-UserScript-Compiler.bat` → Run as administrator**. It installs Node.js if you don't have it, sets up all dependencies, and launches the compiler in your default browser at **http://localhost:5173/**. No manual setup needed. You lazy person.
+
+
 ### Changes
 
 - **`src/App.jsx`** — adds an image upload that passes the icon into the compile options as a `newTabFiles` entry (`newtab/icons/icon-128.png`) and sets `branding.iconPath`.
